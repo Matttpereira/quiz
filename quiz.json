@@ -1,67 +1,73 @@
 {
-  "titulo": "[NOME DO QUIZ]",
+  "titulo": "Monitor IBS/CBS - RAD",
   "segundosPorPergunta": 45,
   "segundosContagem": 3,
   "dobroNaUltima": true,
   "revelarQuandoTodosResponderem": true,
   "perguntas": [
     {
-      "pergunta": "[PERGUNTA 1]",
+      "pergunta": "Qual é a condição para que o crédito de IBS/CBS de uma compra seja homologado no novo sistema da Reforma Tributária?",
       "opcoes": [
-        "[RESPOSTA A]",
-        "[RESPOSTA B]"
+        "A simples emissão da nota fiscal eletrônica pelo fornecedor.",
+        "O efetivo recolhimento do imposto no Fisco pelo fornecedor ou o pagamento direto antecipado via RAD."
       ],
       "certa": 1
     },
     {
-      "pergunta": "[PERGUNTA 2]",
+      "pergunta": "O que é o mecanismo de Recolhimento pelo Adquirente (RAD)?",
       "opcoes": [
-        "[RESPOSTA A]",
-        "[RESPOSTA B]"
+        "A funcionalidade em que a própria empresa compradora recolhe o tributo devido na operação para assegurar o crédito tributário imediato.",
+        "Uma taxa municipal cobrada em compras realizadas de empresas do Simples Nacional."
       ],
       "certa": 0
     },
     {
-      "pergunta": "[PERGUNTA 3]",
+      "pergunta": "Em qual modelo fiscal devem ser emitidas as Notas Fiscais de Ajuste de IBS/CBS (decorrentes de juros, multas ou cancelamentos extemporâneos)?",
       "opcoes": [
-        "[RESPOSTA A]",
-        "[RESPOSTA B]"
+        "Exclusivamente na NF-e Modelo 55 (conforme a NT 2025.002), inclusive por prestadores de serviços.",
+        "Na NFS-e municipal padrão da prefeitura da empresa."
       ],
       "certa": 0
     },
     {
-      "pergunta": "[PERGUNTA 4]",
+      "pergunta": "Qual é o prazo limite para a equipe fiscal revisar as divergências e realizar a manifestação na Apuração Assistida do Fisco?",
       "opcoes": [
-        "[RESPOSTA A]",
-        "[RESPOSTA B]"
+        "Até o último dia útil do mês subsequente, sob risco de aprovação tácita dos cálculos do Fisco.",
+        "Até o dia 10 do próprio mês em que a nota fiscal foi emitida."
       ],
-      "certa": 1
+      "certa": 0
     },
     {
-      "pergunta": "[PERGUNTA 5]",
+      "pergunta": "Como é dividida a monitoria contínua da saúde dos fornecedores no Dootax Monitor?",
       "opcoes": [
-        "[RESPOSTA A]",
-        "[RESPOSTA B]"
+        "Em 4 níveis modulares: Análise Financeira com IA, Triagem Cadastral, Fisco/CNDs e Risco de Mercado.",
+        "Em uma única verificação anual de telefone e endereço no Google Maps."
       ],
-      "certa": 1
+      "certa": 0
     },
     {
-      "pergunta": "[PERGUNTA 6]",
+      "pergunta": "O que significa o indicador de \"Crédito Pendente\" na tela de apuração?",
       "opcoes": [
-        "[RESPOSTA A]",
-        "[RESPOSTA B]"
+        "É o valor de imposto destacado na nota de compra que ainda não pode ser aproveitado porque o fornecedor não quitou o tributo no portal governamental.",
+        "É o imposto referente às vendas em atraso que a sua empresa esqueceu de cobrar dos clientes."
       ],
-      "certa": 1
+      "certa": 0
     },
     {
-      "pergunta": "[PERGUNTA 7]",
+      "pergunta": "Quais são as 5 colunas mínimas obrigatórias para importar dados de compras e vendas na plataforma via planilha CSV agnóstica?",
       "opcoes": [
-        "[RESPOSTA A]",
-        "[RESPOSTA B]",
-        "[RESPOSTA C]",
-        "[RESPOSTA D]"
+        "sentido, data_emissao, cnpj_emitente, cnpj_destinatario e valor.",
+        "codigo_banco, agencia, conta_corrente, nome_motorista e placa_veiculo."
       ],
-      "certa": 2
+      "certa": 0
+    },
+    {
+      "pergunta": "O que a plataforma faz na Fila do RAD antes de gerar a ordem de pagamento da guia (DARF)?",
+      "opcoes": [
+        "Executa uma consulta preventiva na API da Receita Federal para checar se o fornecedor já não quitou o imposto por conta própria, evitando o pagamento em duplicidade.",
+        "Cancela automaticamente o pedido de compra no ERP do cliente."
+      ],
+      "certa": 0
     }
   ]
 }
