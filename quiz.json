@@ -6,66 +6,66 @@
   "revelarQuandoTodosResponderem": true,
   "perguntas": [
     {
-      "pergunta": "Qual é a condição para que o crédito de IBS/CBS de uma compra seja homologado no novo sistema da Reforma Tributária?",
+      "pergunta": "O que significa a sigla RAD no contexto do Dootax Monitor?",
       "opcoes": [
-        "A simples emissão da nota fiscal eletrônica pelo fornecedor.",
-        "O efetivo recolhimento do imposto no Fisco pelo fornecedor ou o pagamento direto antecipado via RAD."
+        "Recolhimento pelo Adquirente (quando a empresa que compra paga o imposto diretamente para garantir o crédito).",
+        "Relatório de Auditoria Digital (um documento em PDF gerado pelo sistema)."
+      ],
+      "certa": 0
+    },
+    {
+      "pergunta": "Com a Reforma Tributária, o crédito de imposto (IBS/CBS) sobre uma compra é liberado automaticamente assim que a nota fiscal é emitida?",
+      "opcoes": [
+        "Sim, funciona exatamente igual ao sistema antigo.",
+        "Não, o crédito só é liberado quando o imposto for efetivamente pago ao Fisco (pelo fornecedor ou via RAD)."
       ],
       "certa": 1
     },
     {
-      "pergunta": "O que é o mecanismo de Recolhimento pelo Adquirente (RAD)?",
+      "pergunta": "Para que serve a ferramenta Dootax Monitor?",
       "opcoes": [
-        "A funcionalidade em que a própria empresa compradora recolhe o tributo devido na operação para assegurar o crédito tributário imediato.",
-        "Uma taxa municipal cobrada em compras realizadas de empresas do Simples Nacional."
+        "Para monitorar a saúde dos fornecedores, calcular a apuração de IBS/CBS e automatizar o pagamento do RAD.",
+        "Para controlar a frota de caminhões e o estoque físico da empresa."
       ],
       "certa": 0
     },
     {
-      "pergunta": "Em qual modelo fiscal devem ser emitidas as Notas Fiscais de Ajuste de IBS/CBS (decorrentes de juros, multas ou cancelamentos extemporâneos)?",
+      "pergunta": "Se um fornecedor estiver com o \"Semáforo Vermelho\" na ferramenta, o que a empresa deve fazer?",
       "opcoes": [
-        "Exclusivamente na NF-e Modelo 55 (conforme a NT 2025.002), inclusive por prestadores de serviços.",
-        "Na NFS-e municipal padrão da prefeitura da empresa."
+        "Ficar em alerta total e enviar as notas desse fornecedor para a Fila do RAD para garantir o crédito tributário.",
+        "Ignorar o sinal, pois a cor não afeta o recolhimento de impostos."
       ],
       "certa": 0
     },
     {
-      "pergunta": "Qual é o prazo limite para a equipe fiscal revisar as divergências e realizar a manifestação na Apuração Assistida do Fisco?",
+      "pergunta": "Se a sua própria empresa pagar o imposto da compra através do RAD, qual é o benefício imediato?",
       "opcoes": [
-        "Até o último dia útil do mês subsequente, sob risco de aprovação tácita dos cálculos do Fisco.",
-        "Até o dia 10 do próprio mês em que a nota fiscal foi emitida."
+        "Garante o direito ao crédito tributário imediato, sem depender de o fornecedor pagar a guia dele.",
+        "Ganha um desconto no valor do produto comprado."
       ],
       "certa": 0
     },
     {
-      "pergunta": "Como é dividida a monitoria contínua da saúde dos fornecedores no Dootax Monitor?",
+      "pergunta": "Qual modelo de Nota Fiscal deve ser usado obrigatoriamente para fazer ajustes de IBS/CBS (como juros, multas ou cancelamentos)?",
       "opcoes": [
-        "Em 4 níveis modulares: Análise Financeira com IA, Triagem Cadastral, Fisco/CNDs e Risco de Mercado.",
-        "Em uma única verificação anual de telefone e endereço no Google Maps."
+        "NF-e Modelo 55 (mesmo para prestadores de serviços).",
+        "Recibo simples impresso em papel."
       ],
       "certa": 0
     },
     {
-      "pergunta": "O que significa o indicador de \"Crédito Pendente\" na tela de apuração?",
+      "pergunta": "O que é o \"Crédito Pendente\" na tela de apuração?",
       "opcoes": [
-        "É o valor de imposto destacado na nota de compra que ainda não pode ser aproveitado porque o fornecedor não quitou o tributo no portal governamental.",
-        "É o imposto referente às vendas em atraso que a sua empresa esqueceu de cobrar dos clientes."
+        "É o imposto da nota de compra que ainda não pode ser usado para abater impostos porque o fornecedor ainda não quitou a guia no governo.",
+        "É um dinheiro que o governo deve devolver em dinheiro na conta bancária da empresa."
       ],
       "certa": 0
     },
     {
-      "pergunta": "Quais são as 5 colunas mínimas obrigatórias para importar dados de compras e vendas na plataforma via planilha CSV agnóstica?",
+      "pergunta": "Como a sua empresa pode enviar os dados de compras e vendas para o Dootax Monitor?",
       "opcoes": [
-        "sentido, data_emissao, cnpj_emitente, cnpj_destinatario e valor.",
-        "codigo_banco, agencia, conta_corrente, nome_motorista e placa_veiculo."
-      ],
-      "certa": 0
-    },
-    {
-      "pergunta": "O que a plataforma faz na Fila do RAD antes de gerar a ordem de pagamento da guia (DARF)?",
-      "opcoes": [
-        "Executa uma consulta preventiva na API da Receita Federal para checar se o fornecedor já não quitou o imposto por conta própria, evitando o pagamento em duplicidade.",
-        "Cancela automaticamente o pedido de compra no ERP do cliente."
+        "De forma automática por integração de sistema (API) ou por uma planilha simples (CSV).",
+        "Apenas digitando nota por nota manualmente na tela."
       ],
       "certa": 0
     }
